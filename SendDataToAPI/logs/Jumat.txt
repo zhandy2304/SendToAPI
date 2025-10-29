@@ -1,0 +1,123 @@
+[15:40:07] Gagal kirim: http:\192.168.1.55\sambashare\FotoPMLG\6032982511660480-159015.jpg (The filename, directory name, or volume label syntax is incorrect)
+[15:40:17] Proses dihentikan.
+[15:40:30] Response (200): {"message":"Parking created","parking":{"uuid":"1e51974d-235f-440c-a7ac-2f7343b4ceaf","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159015","check_in":1737254346,"check_out":null,"check_in_datetime":"2025-01-19 10:39:06","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"6032982511660480","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989631,"updated_at":1747989631,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:30] Kirim ID: 159015 | Respons: 200
+[15:40:30] Response (200): {"message":"Parking created","parking":{"uuid":"fb259715-e3c2-41d6-a6e4-0458aa4b448a","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159017","check_in":1734231670,"check_out":null,"check_in_datetime":"2024-12-15 11:01:10","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"0145200703334872","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989632,"updated_at":1747989632,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:30] Kirim ID: 159017 | Respons: 200
+[15:40:30] Response (200): {"message":"Parking created","parking":{"uuid":"741e5f91-d01e-41dd-96cc-5eaf5f084188","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159020","check_in":1734836560,"check_out":null,"check_in_datetime":"2024-12-22 11:02:40","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"6032981032937633","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989632,"updated_at":1747989632,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:30] Kirim ID: 159020 | Respons: 200
+[15:40:31] Response (200): {"message":"Parking created","parking":{"uuid":"d34e6f04-e346-4ec0-8a28-df27b13e4362","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159022","check_in":1733626482,"check_out":null,"check_in_datetime":"2024-12-08 10:54:42","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"7546270009676821","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989632,"updated_at":1747989632,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:31] Kirim ID: 159022 | Respons: 200
+[15:40:31] Response (200): {"message":"Parking created","parking":{"uuid":"d9b6e8f9-6caf-42a6-a6b1-6e2c7950b3dd","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159036","check_in":1734141919,"check_out":null,"check_in_datetime":"2024-12-14 10:05:19","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"6032982835769785","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989632,"updated_at":1747989632,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:31] Kirim ID: 159036 | Respons: 200
+[15:40:31] Response (200): {"message":"Parking created","parking":{"uuid":"d4621fd4-b884-4dd6-b000-082de752df60","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159038","check_in":1734231509,"check_out":null,"check_in_datetime":"2024-12-15 10:58:29","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"0145200031929294","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989633,"updated_at":1747989633,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:31] Kirim ID: 159038 | Respons: 200
+[15:40:32] Response (200): {"message":"Parking created","parking":{"uuid":"2d2e61f9-29be-4ce8-9f69-7cb7ccd29df0","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159044","check_in":1734837808,"check_out":null,"check_in_datetime":"2024-12-22 11:23:28","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"0145202200614343","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989633,"updated_at":1747989633,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:32] Kirim ID: 159044 | Respons: 200
+[15:40:32] Response (200): {"message":"Parking created","parking":{"uuid":"8e4b6b9a-0f6b-467a-b8cd-9ee586915f81","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159047","check_in":1736046996,"check_out":null,"check_in_datetime":"2025-01-05 11:16:36","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"0145012100036632","status":"complete","category":"motorcycle","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989633,"updated_at":1747989633,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:32] Kirim ID: 159047 | Respons: 200
+[15:40:32] Response (200): {"message":"Parking created","parking":{"uuid":"7c134da6-86bb-40c6-b553-3b8300240b31","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159052","check_in":1733627307,"check_out":null,"check_in_datetime":"2024-12-08 11:08:27","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"0145201700460686","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989634,"updated_at":1747989634,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:32] Kirim ID: 159052 | Respons: 200
+[15:40:32] Response (200): {"message":"Parking created","parking":{"uuid":"abbefae8-c39f-459b-affb-952ba64f4808","user_uuid":null,"parking_spot_uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","vehicle_uuid":null,"transaction_id":"TestDev159056","check_in":1733627337,"check_out":null,"check_in_datetime":"2024-12-08 11:08:57","check_out_datetime":null,"price":null,"payment_method":null,"card_number":"6032984048572121","status":"complete","category":"car","plate_number":null,"plate_number_image":null,"pos_in":null,"pos_out":null,"created_at":1747989634,"updated_at":1747989634,"parking_spot":{"uuid":"0204201a-19f1-438b-8f65-6d2a7e18ae62","name":"Makassar Town Square","description":"Makassar Town Square di Jalan Perintis Kemerdekaan ini terdiri dari tiga lantai. Hati-hati kalap kalau belanja di sini.","latitude":-5.144613,"longitude":119.475233,"radius":1000,"parking_price":2000,"car_first_parking_price":3000,"car_parking_price":3000,"motorcycle_first_parking_price":2000,"motorcycle_parking_price":2000,"truck_first_parking_price":5000,"truck_parking_price":5000,"reservation_price":10000,"reservation_slots":50,"reservation_max_slots":200,"car_slots":50,"car_max_slots":200,"motorcycle_slots":50,"motorcycle_max_slots":200,"truck_slots":255,"truck_max_slots":444,"available_type":"[\"car\", \"motorcycle\", \"truck\", \"reservation\"]","picture":"https:\/\/cdn.idntimes.com\/content-images\/post\/20191003\/47693287-790866874600636-5675223907801136832-n-ea0782d0a670c84575c286203a9a9e75.jpg","status":"open","timezone":"Asia\/Makassar","created_at":1705888600,"updated_at":1731577725,"qris_client_id":null,"ongoing_count":0},"vehicle":null}}
+[15:40:32] Kirim ID: 159056 | Respons: 200
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1733916041,
+  "price": "18000",
+  "posout": "PK LG",
+  "payment_method": "BCA",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:33] Response (404): 
+[15:40:33] Kirim ID: 65407 | Respons: 404
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1733823885,
+  "price": "4000",
+  "posout": "PK LOADING",
+  "payment_method": "Mandiri",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:33] Response (404): 
+[15:40:33] Kirim ID: 65666 | Respons: 404
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1737262098,
+  "price": "6000",
+  "posout": "PK LG",
+  "payment_method": "BRI",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:33] Response (404): 
+[15:40:33] Kirim ID: 72634 | Respons: 404
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1736313303,
+  "price": "8000",
+  "posout": "PK LG",
+  "payment_method": "Mandiri",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:33] Response (404): 
+[15:40:33] Kirim ID: 74108 | Respons: 404
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1734568554,
+  "price": "3000",
+  "posout": "PK MOTOR",
+  "payment_method": "Mandiri",
+  "status": "complete",
+  "vehicle": {"category": "motorcycle"}
+}
+[15:40:33] Response (404): 
+[15:40:33] Kirim ID: 80578 | Respons: 404
+[15:40:33] Data JSON yang dikirim: {
+  "check_out": 1734500093,
+  "price": "8000",
+  "posout": "PK LG",
+  "payment_method": "BCA",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:34] Response (404): 
+[15:40:34] Kirim ID: 82266 | Respons: 404
+[15:40:34] Data JSON yang dikirim: {
+  "check_out": 1735190434,
+  "price": "8000",
+  "posout": "PK LG",
+  "payment_method": "BCA",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:34] Response (404): 
+[15:40:34] Kirim ID: 83701 | Respons: 404
+[15:40:34] Data JSON yang dikirim: {
+  "check_out": 1737383790,
+  "price": "10000",
+  "posout": "PK MOTOR",
+  "payment_method": "BCA",
+  "status": "complete",
+  "vehicle": {"category": "motorcycle"}
+}
+[15:40:34] Response (200): 
+[15:40:34] Kirim ID: 88031 | Respons: 200
+[15:40:34] Data JSON yang dikirim: {
+  "check_out": 1736259680,
+  "price": "4000",
+  "posout": "PK MOTOR",
+  "payment_method": "Mandiri",
+  "status": "complete",
+  "vehicle": {"category": "car"}
+}
+[15:40:34] Response (200): 
+[15:40:34] Kirim ID: 118115 | Respons: 200
+[15:40:34] Data JSON yang dikirim: {
+  "check_out": 1735403244,
+  "price": "5000",
+  "posout": "PK MOTOR",
+  "payment_method": "BCA",
+  "status": "complete",
+  "vehicle": {"category": "motorcycle"}
+}
+[15:40:35] Response (200): 
+[15:40:35] Kirim ID: 120434 | Respons: 200
+[15:40:35] Proses dihentikan.
